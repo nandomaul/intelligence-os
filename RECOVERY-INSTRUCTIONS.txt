@@ -1,0 +1,11 @@
+INTELLIGENCE OS - CLEAN RECOVERY PROJECT
+
+1. Extract this ZIP into a NEW folder.
+2. Open Terminal inside that extracted folder.
+3. Run:
+   npm install
+   npm run typecheck
+   npm run dev
+
+Do not merge this folder into the broken project.
+Keep the old project as backup.

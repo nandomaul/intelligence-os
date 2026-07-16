@@ -1,0 +1,21 @@
+Intelligence OS V1.6 Merged Recovery
+
+This package is built from the latest V1.4.x interaction branch, not the earlier recovery branch.
+
+Included corrections:
+- latest chat-first composer and attachment menu
+- latest project sorting, pinned indicators, unread behavior, archive/delete actions
+- latest Explore and Full View workspace flow
+- video/logo/avatar asset slots
+- clean chat messages without repeated user/bot avatars and names
+- per-chat scroll position preserved in session storage
+- background AI replies do not force the chat to the bottom
+- explicit tool/action clicks still scroll to the active composer area
+- Save as Project toast includes View here and opens Projects Full View
+- monochrome composer tool controls
+- reduced library-panel corner radius
+- new local-storage namespace to prevent stale prototype state from overriding the merged build
+
+Verified before packaging:
+npm run typecheck
+npm run build
